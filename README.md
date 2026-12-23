@@ -2,10 +2,12 @@
 
 - Klikněte sem: https://gemini.google.com/customize/skills/d/1aMbiE1qwyNw3xfAgsGEhz1Th8BJc1Wjl
 - Vpravo nahoře: Přidat dovednost
-- Nový chat, napiště @html a vyberte html-js-programátor
+- Nový chat, napište @html a vyberte html-js-programátor
 - Napište co potřebujete, ono se vás to zeptá. Nepište jak to má udělat.
 
 # Příklad
+
+https://share.gemini.google/OuHyDJtsObsg
 
 ## Zadání
 
@@ -45,8 +47,8 @@ Jakmile mi dáš konkrétní parametry (stačí např. *„ES2024, drag&drop + l
 4. malé a střední
 5. ano
 
-## Kód
+## Odpověď - kód
 
-Tady už udělá přímo kód funkční HTML stránky ke stažení.
+Tady už udělá přímo kód funkční HTML stránky ke stažení. Uložíte (šipka dolů v kolečku v tom černém poli s kódem), Ctrl-J a přímo z toho výpisu ho spustíte. 
 
-Pokud při upřesnění něčemu nerozumíte, zepejte se ho. 5 jsem odpověděl že ano, protože "podle čuchu" by tohle měl zvládnout bez chyby. Jinak je lepší přidat Nápovědu až po odladělí.
+Pokud při upřesnění něčemu nerozumíte, zepejte se ho. 5 jsem odpověděl že ano, protože "podle čuchu" by tohle měl zvládnout bez chyby. Jinak je lepší přidat Nápovědu až po odladění.
